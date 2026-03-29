@@ -35,6 +35,10 @@ AI:  Found 3 Workers: api-gateway, auth-worker, image-resizer
 | `cf_r2_buckets`    | List R2 storage buckets              |
 | `cf_cache_purge`   | Purge cache (all or specific URLs)   |
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ofershap-mcp-server-cloudflare).
+
 ## Quick Start
 
 ### With Claude Desktop
